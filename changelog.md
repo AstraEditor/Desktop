@@ -2,6 +2,15 @@ This document is the authoritative source for TurboWarp's changelogs. Everything
 
 Prefix notes with "Windows:", "macOS:", or "Linux:" as needed. Do not use **formatting** or [links](https://desktop.turbowarp.org/).
 
+# 1.2.9 (2026-10-19)
+
+- 修复SPA插件的诸多问题
+- [scratch-vm]跟进上游
+- 为扩展预览增加预览JS选项
+- 修复变量无法删除的问题
+- 增加一个选项，可在扩展库添加扩展时使用JS导入而非URL导入
+- 增加扩展加入方式的指示器
+
 # 1.2.8 (2026-08-25)
 
 - 修复全屏的时候会隐藏工具栏，它应该在编辑器中一直显示

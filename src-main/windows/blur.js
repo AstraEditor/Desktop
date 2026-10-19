@@ -8,7 +8,7 @@ const generateCSS = (alphaGain) => `
         }
 
         [class*=menu-bar_menu-bar]:not([class*=menu-bar_menu-bar-item]):not([class*=menu-bar_menu-bar-button]){
-            background: linear-gradient(to right, color-mix(in srgb, $menu-bar-background, transparent ${15 * alphaGain}%), $menu-bar-background) !important;
+            background: color-mix(in srgb, $menu-bar-background, transparent ${5 * alphaGain}%) !important;
         }
         [class*=menu-bar_main-menu],[class*=menu-bar_control-bar]{
             background-color: transparent !important;

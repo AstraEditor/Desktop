@@ -724,6 +724,7 @@ class EditorWindow extends ProjectRunningWindow {
 
     this.ipc.handle('set-window-theme', (event, theme) => {
       if (process.platform === 'win32') {
+        if(!theme) theme = "{}";
         /** @type {string} */
         const themeString = JSON.parse(theme).gui ?? 'dark';
         if (themeString.indexOf('light') !== -1 || themeString.indexOf('white') !== -1) nativeTheme.themeSource = 'light';

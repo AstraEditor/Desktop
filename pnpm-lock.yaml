@@ -1075,6 +1075,9 @@ importers:
       '@babel/preset-env':
         specifier: 7.14.8
         version: 7.14.8(@babel/core@7.13.10(supports-color@8.1.1))(supports-color@8.1.1)
+      '@turbowarp/scratch-l10n':
+        specifier: workspace:*
+        version: link:../scratch-l10n
       adm-zip:
         specifier: 0.4.11
         version: 0.4.11
@@ -1130,17 +1133,14 @@ importers:
         specifier: 3.3.3
         version: 3.3.3
       scratch-audio:
-        specifier: 0.1.0-prerelease.20231221012053
-        version: 0.1.0-prerelease.20231221012053
+        specifier: workspace:*
+        version: link:../scratch-audio
       scratch-blocks:
-        specifier: 0.1.0-prerelease.20230527085947
-        version: 0.1.0-prerelease.20230527085947(supports-color@8.1.1)
-      scratch-l10n:
-        specifier: 3.16.20231222031921
-        version: 3.16.20231222031921(supports-color@8.1.1)
+        specifier: workspace:*
+        version: link:../scratch-blocks
       scratch-render:
-        specifier: 0.1.0-prerelease.20231220210403
-        version: 0.1.0-prerelease.20231220210403(scratch-render-fonts@https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961)(webpack@5.106.2)
+        specifier: workspace:*
+        version: link:../scratch-render
       scratch-render-fonts:
         specifier: github:TurboWarp/scratch-render-fonts#master
         version: https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961
@@ -2785,8 +2785,8 @@ packages:
   '@turbowarp/startaudiocontext@1.0.0':
     resolution: {integrity: sha512-BJ7EVYVwuTH/Tr6tEaLaXA5TCi8qKxNWsxohNqxIEDzykN+FscgOALhEMUlNc6vgcmOi7yQFJ82Prx9bnY5DgA==}
 
-  '@turbowarp/types@https://codeload.github.com/TurboWarp/types-tw/tar.gz/7c09a0f37d6e08a3f5b09f172d5c017009999441':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/TurboWarp/types-tw/tar.gz/7c09a0f37d6e08a3f5b09f172d5c017009999441}
+  '@turbowarp/types@https://codeload.github.com/TurboWarp/types-tw/tar.gz/94fbcff9f8a1d43b1e7c7aa9795ae39bdc58ce20':
+    resolution: {gitHosted: true, integrity: sha512-fUC4OIQ3cdQGfnZsddeYSa1DfzZFY4iEHEqb+9CNjntWV6TiKTLZ1p/q28KfE6ZU9YjZjFlU3lyvhsRNK1n05A==, tarball: https://codeload.github.com/TurboWarp/types-tw/tar.gz/94fbcff9f8a1d43b1e7c7aa9795ae39bdc58ce20}
     version: 0.0.14
 
   '@types/babel__core@7.20.5':
@@ -3137,6 +3137,7 @@ packages:
   '@xmldom/xmldom@0.8.13':
     resolution: {integrity: sha512-KRYzxepc14G/CEpEGc3Yn+JKaAeT63smlDr+vjB8jRfgTBBI9wRj/nkQEO+ucV8p8I9bfKLWp37uHgFrbntPvw==}
     engines: {node: '>=10.0.0'}
+    deprecated: this version has critical issues, please update to the latest version
 
   '@xtuc/ieee754@1.2.0':
     resolution: {integrity: sha512-DX8nKgqcGwsc0eJSqYt5lwP4DH5FlHnmuWWBRy7X0NcaGR0ZtuyeESgMwTYVEtxmsNGY+qit4QYT/MIYTOTPeA==}
@@ -3546,10 +3547,6 @@ packages:
     resolution: {integrity: sha512-Wm6ukoaOGJi/73p/cl2GvLjTI5JM1k/O14isD73YML8StrH/7/lRFgmg8nICZgD3bZZvjwCGxtMOD3wWNAu8cg==}
     engines: {node: '>= 4.5.0'}
     hasBin: true
-
-  audio-context@1.0.1:
-    resolution: {integrity: sha512-b7ZmHGyjcAI3KmshPa4YSPxPbjglZQtKfZtzqhUfE3VeoANTsNffywkmujI32Sj31Aku/aB9s3BW4r3nmTF88g==}
-    deprecated: Depends on Web-Audio-API implementation. Use either web-audio-api, web-audio-js or web-audio-engine package.
 
   autoprefixer@10.5.4:
     resolution: {integrity: sha512-MaU0U/za7N3r6brxD4YB/l4NSrFzLPlANv6wEuQVaIPlD3L4W9rFcQPbL/EilY9BHhHvhfcz3gInDLrEtWT4EA==}
@@ -4401,6 +4398,7 @@ packages:
   clone-buffer@1.0.0:
     resolution: {integrity: sha512-KLLTJWrvwIP+OPfMn0x2PheDEP20RPUcGXj/ERegTgdmPEZylALQldygiqrPPu8P45uNuPs7ckmReLY6v/iA5g==}
     engines: {node: '>= 0.10'}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   clone-deep@4.0.1:
     resolution: {integrity: sha512-neHB9xuzh/wk0dIHweyAXv2aPGZIVk3pLMe+/RNzINf17fe0OG96QroktYAUm7SM1PBnzTabaLboqqxDyMU+SQ==}
@@ -5132,9 +5130,6 @@ packages:
     resolution: {integrity: sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==}
     engines: {node: '>= 4'}
 
-  dompurify@2.2.7:
-    resolution: {integrity: sha512-jdtDffdGNY+C76jvodNTu9jt5yYj59vuTUyx+wXdzcSwAGTYZDAQkQ7Iwx9zcGrA4ixC1syU4H3RZROqRxokxg==}
-
   dompurify@3.4.12:
     resolution: {integrity: sha512-zQvGet8Z2sWbQhCmfFz/T5QWH2oBmjnqK3qvOjaqaNLrLEF912WamU+ohnTp0TCep/MFVHpdJuCZEdFOdTnEFg==}
 
@@ -5611,6 +5606,7 @@ packages:
   eslint@9.39.5:
     resolution: {integrity: sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -6377,9 +6373,6 @@ packages:
   global@4.3.2:
     resolution: {integrity: sha512-/4AybdwIDU4HkCUbJkZdWpe4P6vuw/CUtu+0I1YlLIPe7OlUO7KNJ+q/rO70CW2/NW6Jc6I62++Hzsf5Alu6rQ==}
 
-  global@4.4.0:
-    resolution: {integrity: sha512-wv/LAoHdRE3BeTGz53FAamhGlPLhlssK45usmGFThIi4XqnBmjKQ16u+RNbP7WvigRZDxUsM0J3gcQ5yicaL0w==}
-
   globals@11.12.0:
     resolution: {integrity: sha512-WOBp/EEGUiIsJSp7wcv/y6MO+lV9UoncWqxuFfm8eBwzWNgyfBd6Gz+IeKQ9jCmyhoH99g15M3T+QaVHFjizVA==}
     engines: {node: '>=4'}
@@ -6740,10 +6733,6 @@ packages:
   https-proxy-agent@7.0.6:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
-
-  hull.js@0.2.10:
-    resolution: {integrity: sha512-UO3W30HxhWgeSpNKCdXt00xkwjRTGmhQaoZNP8ll509Nl+DP9juXE3wRGizihuop08FSB4xtAWIbWSe+RxEoog==}
-    deprecated: This package is unmaintained and vulnerable. Do not use it.
 
   human-signals@2.1.0:
     resolution: {integrity: sha512-B4FFZ6q/T2jhhksgkbEW3HBvWIfDW85snkQgawt07S7J5QXTk6BkNV+0yAeZrM5QpMAdYlocGoljn0sJ/WQkFw==}
@@ -8902,6 +8891,7 @@ packages:
 
   path-dirname@1.0.2:
     resolution: {integrity: sha512-ALzNPpyNq9AqXMBjeymIjFDAkAFH06mHJH/cSBHAgU0s4vfpBn6b2nf8tiRLvagKD8RbTpq2FKTBg7cl9l3c7Q==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   path-exists@3.0.0:
     resolution: {integrity: sha512-bpC7GYwiDYQ4wYLe+FA8lhRjhQCMcQGuSgGGqDkg/QerRWw9CmGRT0iSOVRSZJ29NMLZgIzqaljJ63oaL4NIJQ==}
@@ -9405,9 +9395,6 @@ packages:
   raw-body@3.0.2:
     resolution: {integrity: sha512-K5zQjDllxWkf7Z5xJdV0/B0WTNqx6vxG70zJE4N0kBs4LovmEYWJzQGxC9bS9RAKu3bgM40lrd5zoLJ12MQ5BA==}
     engines: {node: '>= 0.10'}
-
-  raw-loader@0.5.1:
-    resolution: {integrity: sha512-sf7oGoLuaYAScB4VGr0tzetsYlS8EJH6qnTCfQ/WVEa89hALQ4RQfCKt5xCyPQKPDUbVUAIP1QsxAwfAjlDp7Q==}
 
   raw-loader@4.0.2:
     resolution: {integrity: sha512-ZnScIV3ag9A4wPX/ZayxL/jZH+euYb6FcUinPcgiQW0+UBtEv0O6Q3lGd3cqJ+GHH+rksEv3Pj99oxJ3u3VIKA==}
@@ -9975,22 +9962,8 @@ packages:
     resolution: {integrity: sha512-eflK8wEtyOE6+hsaRVPxvUKYCpRgzLqDTb8krvAsRIwOGlHoSgYLgBXoubGgLd2fT41/OUYdb48v4k4WWHQurA==}
     engines: {node: '>= 10.13.0'}
 
-  scratch-audio@0.1.0-prerelease.20231221012053:
-    resolution: {integrity: sha512-NtleZZPFHcmDtybyNpGjgINTCmfqJHSPiRBn5Crvk8kqKPbYSr1vnFRJlO1JwjTHi+xK0BJscQoxW0ad3cquUw==}
-
-  scratch-blocks@0.1.0-prerelease.20230527085947:
-    resolution: {integrity: sha512-wvh7+9X5FeuPM0tfhvqu3TFpNCmx52IcMR1Ysxm0cR/s1dvnwHEAhRZM/6xlx1WQpVT7aD7hU04j7qYaRO0YWw==}
-
-  scratch-l10n@3.15.20230527032201:
-    resolution: {integrity: sha512-nUqHPQrG9Eal1M+AY/2gJlje7O5W9yZ9yaLsWWScgYPYGFm8rxFnVk8pcEmZCzghz+folsfuN0zS0bPKDopr/Q==}
-    hasBin: true
-
   scratch-l10n@3.16.20231013034330:
     resolution: {integrity: sha512-zHiSFijBt5Dq7ceLIxEhXvgDn997r3HVXkGjMSQmyA4oyzYwCOVvzoxtu5U2UrxNEcJy7beFLfIn5GrV66/PvQ==}
-    hasBin: true
-
-  scratch-l10n@3.16.20231222031921:
-    resolution: {integrity: sha512-nKm6cc2cMh1lGRLuj3ItPJNU0YW6RNht0CP/d82hRPEdyOlsfFqMbM+6+1rrzivjd2Cg3HZM/VqXR1BsH96QNA==}
     hasBin: true
 
   scratch-parser@https://codeload.github.com/TurboWarp/scratch-parser/tar.gz/fb65ba09d78ab6a0d19ce908d64b72d1a122312f:
@@ -10005,12 +9978,6 @@ packages:
     resolution: {gitHosted: true, tarball: https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961}
     version: 1.0.0
 
-  scratch-render@0.1.0-prerelease.20231220210403:
-    resolution: {integrity: sha512-5o3CGdYod+rqidWHcNv3WO6Jr0qVDmQ4SFtupV1hLnwp5N9jcCPU7m+5Hva1IToixthanT1Z4ohPIAGYYkgp8w==}
-    version: 0.1.0-prerelease.20231220210403
-    peerDependencies:
-      scratch-render-fonts: ^1.0.0-prerelease
-
   scratch-sb1-converter@0.2.7:
     resolution: {integrity: sha512-MF1NzmRLbgCiq7wiSTuk2C9rQC8uM5Wj7SaYsn1SEMWNK9rtK0uc3LSm8FnEt14QS/1Icx2YgMsUPKR0HaPDdQ==}
 
@@ -10019,12 +9986,6 @@ packages:
 
   scratch-storage@2.3.1:
     resolution: {integrity: sha512-kBxJLFGQsimP35YHig+8op5V9+FLfO7mXbhSLj4712dyHTXvyMKYY8GAf7KT283kQrUpDApehJU4Jx5PXSjLXQ==}
-
-  scratch-svg-renderer@0.2.0:
-    resolution: {integrity: sha512-Q0ahFFRt8ApvR7uS7DHiKOx8neQJAd0zpVS6NpwITtWKj5Aet8KwrKKkEqr9s7YCKMtiLWwL+LarXIcO94qxRg==}
-    version: 0.2.0
-    peerDependencies:
-      scratch-render-fonts: ^1.0.0-prerelease
 
   scratch-translate-extension-languages@1.0.7:
     resolution: {integrity: sha512-6+bQU9iVYv23T8J0SjpV6MTugm0y8myh/4DPgu1BGfccysdkaWzu3MkNGQyQRUlbqAiW9wM7ctfv3USPEkzTgg==}
@@ -10388,9 +10349,6 @@ packages:
   stack-utils@2.0.6:
     resolution: {integrity: sha512-XlkWvfIm6RmsWtNJx+uqtKLS8eqFbxUg0ZzLXqY0caEy9l7hruX8IpiDnjsLavoBgqCCR71TqWO8MaXYheJ3RQ==}
     engines: {node: '>=10'}
-
-  startaudiocontext@1.2.1:
-    resolution: {integrity: sha512-ooOQhOAoCwzMIRwWd9j7xF8kAMo1Wv7Zfw+q6dWDW5gxJUKx15HJXWDg89GMDqfdle9xsqPv+uioneX+bI643g==}
 
   stat-mode@1.0.0:
     resolution: {integrity: sha512-jH9EhtKIjuXZ2cWxmXS8ZP80XyC3iasQxMDV8jzhNJpfDb7VbQLVW4Wvsxz9QZvzV+G4YoSfBUVKDOyxLzi/sg==}
@@ -15787,7 +15745,7 @@ snapshots:
     dependencies:
       '@turbowarp/json': 0.1.2
       '@turbowarp/scratchblocks': 3.6.7
-      '@turbowarp/types': https://codeload.github.com/TurboWarp/types-tw/tar.gz/7c09a0f37d6e08a3f5b09f172d5c017009999441
+      '@turbowarp/types': https://codeload.github.com/TurboWarp/types-tw/tar.gz/94fbcff9f8a1d43b1e7c7aa9795ae39bdc58ce20
       adm-zip: 0.5.18
       chokidar: 4.0.3
       ejs: 3.1.10
@@ -15846,7 +15804,7 @@ snapshots:
 
   '@turbowarp/startaudiocontext@1.0.0': {}
 
-  '@turbowarp/types@https://codeload.github.com/TurboWarp/types-tw/tar.gz/7c09a0f37d6e08a3f5b09f172d5c017009999441': {}
+  '@turbowarp/types@https://codeload.github.com/TurboWarp/types-tw/tar.gz/94fbcff9f8a1d43b1e7c7aa9795ae39bdc58ce20': {}
 
   '@types/babel__core@7.20.5':
     dependencies:
@@ -16293,12 +16251,12 @@ snapshots:
   '@webpack-cli/configtest@2.1.1(webpack-cli@5.1.4)(webpack@5.106.2)':
     dependencies:
       webpack: 5.106.2(clean-css@4.2.4)(html-minifier-terser@5.1.1)(postcss@8.5.23)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-cli: 5.1.4(webpack-dev-server@5.2.6)(webpack@5.106.2)
+      webpack-cli: 5.1.4(webpack-dev-server@4.15.2)(webpack@5.106.2)
 
   '@webpack-cli/info@2.0.2(webpack-cli@5.1.4)(webpack@5.106.2)':
     dependencies:
       webpack: 5.106.2(clean-css@4.2.4)(html-minifier-terser@5.1.1)(postcss@8.5.23)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-cli: 5.1.4(webpack-dev-server@5.2.6)(webpack@5.106.2)
+      webpack-cli: 5.1.4(webpack-dev-server@4.15.2)(webpack@5.106.2)
 
   '@webpack-cli/serve@2.0.5(webpack-cli@5.1.4)(webpack-dev-server@4.15.2)(webpack@5.106.2)':
     dependencies:
@@ -16795,10 +16753,6 @@ snapshots:
   at-least-node@1.0.0: {}
 
   atob@2.1.2: {}
-
-  audio-context@1.0.1:
-    dependencies:
-      global: 4.4.0
 
   autoprefixer@10.5.4(postcss@8.5.23):
     dependencies:
@@ -19256,8 +19210,6 @@ snapshots:
     dependencies:
       domelementtype: 2.3.0
 
-  dompurify@2.2.7: {}
-
   dompurify@3.4.12:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
@@ -21611,11 +21563,6 @@ snapshots:
       min-document: 2.19.2
       process: 0.5.2
 
-  global@4.4.0:
-    dependencies:
-      min-document: 2.19.2
-      process: 0.11.10
-
   globals@11.12.0: {}
 
   globals@12.4.0:
@@ -22107,8 +22054,6 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
-
-  hull.js@0.2.10: {}
 
   human-signals@2.1.0: {}
 
@@ -25455,8 +25400,6 @@ snapshots:
       iconv-lite: 0.7.3
       unpipe: 1.0.0
 
-  raw-loader@0.5.1: {}
-
   raw-loader@4.0.2(webpack@5.106.2):
     dependencies:
       loader-utils: 2.0.4
@@ -26236,49 +26179,12 @@ snapshots:
       ajv-formats: 2.1.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  scratch-audio@0.1.0-prerelease.20231221012053:
-    dependencies:
-      audio-context: 1.0.1
-      minilog: 3.1.0
-      startaudiocontext: 1.2.1
-
-  scratch-blocks@0.1.0-prerelease.20230527085947(supports-color@8.1.1):
-    dependencies:
-      exports-loader: 0.7.0
-      google-closure-library: 20190301.0.0
-      imports-loader: 0.8.0
-      scratch-l10n: 3.15.20230527032201(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - supports-color
-
-  scratch-l10n@3.15.20230527032201(supports-color@8.1.1):
-    dependencies:
-      '@babel/cli': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
-      '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@transifex/api': 4.2.5
-      babel-plugin-react-intl: 3.5.1(supports-color@8.1.1)
-      download: 8.0.0
-      transifex: 1.6.6
-    transitivePeerDependencies:
-      - supports-color
-
   scratch-l10n@3.16.20231013034330(supports-color@4.4.0):
     dependencies:
       '@babel/cli': 7.29.7(@babel/core@7.29.7(supports-color@4.4.0))
       '@babel/core': 7.29.7(supports-color@4.4.0)
       '@transifex/api': 4.2.5
       babel-plugin-react-intl: 3.5.1(supports-color@4.4.0)
-      download: 8.0.0
-      transifex: 1.6.6
-    transitivePeerDependencies:
-      - supports-color
-
-  scratch-l10n@3.16.20231222031921(supports-color@8.1.1):
-    dependencies:
-      '@babel/cli': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
-      '@babel/core': 7.29.7(supports-color@8.1.1)
-      '@transifex/api': 4.3.0
-      babel-plugin-react-intl: 3.5.1(supports-color@8.1.1)
       download: 8.0.0
       transifex: 1.6.6
     transitivePeerDependencies:
@@ -26299,21 +26205,6 @@ snapshots:
   scratch-render-fonts@https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961:
     dependencies:
       base64-loader: 1.0.0
-
-  scratch-render@0.1.0-prerelease.20231220210403(scratch-render-fonts@https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961)(webpack@5.106.2):
-    dependencies:
-      grapheme-breaker: 0.3.2
-      hull.js: 0.2.10
-      ify-loader: 1.0.4
-      linebreak: 0.3.0
-      minilog: 3.1.0
-      raw-loader: 0.5.1
-      scratch-render-fonts: https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961
-      scratch-storage: 1.3.6(webpack@5.106.2)
-      scratch-svg-renderer: 0.2.0(scratch-render-fonts@https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961)
-      twgl.js: 4.4.0
-    transitivePeerDependencies:
-      - webpack
 
   scratch-sb1-converter@0.2.7:
     dependencies:
@@ -26345,16 +26236,6 @@ snapshots:
     transitivePeerDependencies:
       - encoding
       - webpack
-
-  scratch-svg-renderer@0.2.0(scratch-render-fonts@https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961):
-    dependencies:
-      base64-js: 1.2.1
-      base64-loader: 1.0.0
-      dompurify: 2.2.7
-      fastestsmallesttextencoderdecoder: 1.0.22
-      minilog: 3.1.0
-      scratch-render-fonts: https://codeload.github.com/TurboWarp/scratch-render-fonts/tar.gz/7b6768fc6dfef6b343a06f992587b74807043961
-      transformation-matrix: 1.15.0
 
   scratch-translate-extension-languages@1.0.7: {}
 
@@ -26916,8 +26797,6 @@ snapshots:
   stack-utils@2.0.6:
     dependencies:
       escape-string-regexp: 2.0.0
-
-  startaudiocontext@1.2.1: {}
 
   stat-mode@1.0.0: {}
 
@@ -28452,7 +28331,7 @@ snapshots:
       watchpack: 2.5.2
       webpack-sources: 3.5.1
     optionalDependencies:
-      webpack-cli: 5.1.4(webpack-dev-server@5.2.6)(webpack@5.106.2)
+      webpack-cli: 5.1.4(webpack-dev-server@4.15.2)(webpack@5.106.2)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@swc/core'
